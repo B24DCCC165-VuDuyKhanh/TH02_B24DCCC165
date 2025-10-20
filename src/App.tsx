@@ -1,26 +1,29 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
+import WeatherApp from "./components/Thoitiet";
+import StudentList from "./components/Sinhvien";
+import StudentDetail from "./components/Chitietsv";
+import NewsApp from "./components/Tintuc";
+import "./App.css"
 
-function App() {
+
+
+export default function Trangchu() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <nav>
+        <Link to="/">Trang chủ</Link>
+        <Link to="/bai1">Bài 1</Link>
+        <Link to="/bai2">Bài 2</Link>
+        <Link to="/bai3">Bài 3</Link>
+      </nav>
+
+      <Routes>
+        <Route path="/" element={<h2>Đang ở trang chủ TH02_B24DCCC165</h2>} />
+        <Route path="/bai1" element={<WeatherApp />} />
+        <Route path="/bai2" element={<StudentList />} />
+        <Route path="/bai2/:id" element={<StudentDetail />} />
+        <Route path="/bai3" element={<NewsApp/>}/>
+      </Routes>
+    </Router>
   );
 }
-
-export default App;
