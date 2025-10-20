@@ -1,5 +1,5 @@
 nav {
-  background-color: #0078d7; /* xanh dương */
+  background-color: #0078d7;
   padding: 10px 20px;
   display: flex;
   gap: 20px;
@@ -14,3 +14,4 @@ nav a {
 nav a:hover {
   text-decoration: underline;
 }
+
