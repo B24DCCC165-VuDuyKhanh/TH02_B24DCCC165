@@ -3,7 +3,7 @@ import WeatherApp from "./components/Thoitiet";
 import StudentList from "./components/Sinhvien";
 import StudentDetail from "./components/Chitietsv";
 import NewsApp from "./components/Tintuc";
-import "./App.css"
+import "./Style.css"
 
 
 
